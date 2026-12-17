@@ -50,6 +50,6 @@ class MainActivity : AppCompatActivity() {
 
     private companion object {
         const val ICONS = "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots"
-        const val STORE = "https://openstore.pfay.workers.dev/app/p32929"
+        const val STORE = "https://openstore.cc.cd/app/p32929"
     }
 }
